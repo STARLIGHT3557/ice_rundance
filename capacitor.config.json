@@ -1,0 +1,11 @@
+{
+  "appId": "com.icedance.game",
+  "appName": "冰面炫舞",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

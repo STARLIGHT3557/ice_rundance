@@ -1,6 +1,23 @@
+# 系统文件
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# 编辑器
 .vscode/
 .idea/
 *.log
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Android 构建产物（android/.gitignore 另有规则）
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# 本地环境
+local.properties
+.env
